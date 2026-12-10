@@ -12,13 +12,13 @@ func main() {
 	periods := []int{14, 0, -3, 45}
 	for i, days := range periods {
 		ok, msg := loan.ValidatePeriod(days)
-		fmt.Printf("%d) %3 days -> valid=%t (%s)\n", i+1, days, ok, msg)
+		fmt.Printf("%d) %3d days -> valid=%t (%s)\n", i+1, days, ok, msg)
 	}
 
 	reader := "teacher"
 	switch reader {
 	case "student":
-		fmt.Println("linit: 14 days")
+		fmt.Println("limit: 14 days")
 	case "teacher":
 		fmt.Println("limit: 30 days")
 	default:
