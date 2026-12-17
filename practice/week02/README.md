@@ -1,0 +1,3 @@
+# Week 2: Book Catalog in Go
+
+This catalog uses a slice (`[]Book`) to keep all books in the order they were added, because maps in Go do not keep order. It also uses a map (`map[int]int`) to connect each book ID to its position in the slice, so finding a book or checking for duplicate IDs is very fast. We store only the index in the map instead of a copy of the whole book, so each book exists in only one place and the two collections stay consistent.
